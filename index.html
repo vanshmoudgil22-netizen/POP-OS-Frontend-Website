@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POP</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="script.js"></script>
+
+</head>
+
+<body>
+  <div class="utility-bar">
+    <a href="#"><b>search</b></a>
+    <a href="#"><b>contact</b></a>
+    <a href="#"><b>log in</b></a>
+    <a href="#"><b>register</b></a>
+    <a href="#"><b>cart</b></a>
+  </div>
+
+ 
+  <div class="logo-wrapper">
+    <img
+      src="data:image/webp;base64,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"
+      alt="System76" />
+
+  </div>
+
+
+  <nav class="desktop-nav">
+    <a href="#">laptops</a>
+    <a href="#">desktops</a>
+    <a href="#">workstations</a>
+    <a href="#">mini</a>
+    <a href="#">servers</a>
+    <a href="#">keyboards</a>
+    <a href="#">components</a>
+    <a href="#">pop!_os</a>
+    <a href="#">merch</a>
+    <a href="#">specials</a>
+  </nav>
+
+  <!-- Mobile Hamburger, shown on small screens -->
+  <div class="nav-mobile-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="hero-title">Welcome to Pop!_OS</h1>
+    <p class="hero-subtitle">
+      Unleash your potential on Pop!_OS: an operating system for STEM and creative professionals.
+    </p>
+    <div class ="button-container">
+      <button class="btn-download">DOWNLOAD</button>
+      <button class="btn-donate">DONATE TO POP</button>
+    </div:class>
+  </section>
+
+
+  <!-- Evolving Section -->
+  <section class="evolving-section">
+    <h2>POP!_OS IS EVOLVING</h2>
+    <p class="centered-text">
+  COSMIC, our budding desktop environment, brings new features, refinements, core apps, stability, security, and
+  performance to Pop!_OS users everywhere.
+</p>
+
+    <a href="#">LEARN MORE ABOUT COSMIC</a>
+  </section>
+
+  <!-- Video Section -->
+  <section class="meet-popos-section" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+    <h2 class="meet-title" style="text-align: center;">MEET POP!_OS</h2>
+    <div class="meet-video-wrapper" style="position: relative; display: flex; align-items: center; justify-content: center;">
+      <a href="https://youtu.be/SrWw2LeZ21U" target="_blank" style="display: inline-block; position: relative;">
+        <img alt="Workflow Customization video" src="https://img.youtube.com/vi/SrWw2LeZ21U/maxresdefault.jpg" class="meet-video" style="display: block; max-width: 100%; height: auto; border-radius: 12px;" />
+        <span class="meet-play-icon" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 64px; color: white; text-shadow: 0 2px 8px rgba(0,0,0,0.6); pointer-events: none;">&#9654;</span>
+      </a>
+    </div>
+  </section>
+  <section class="features-section">
+    <div class="feature-header">
+      <div class="feature-label"><b>FEATURES</b></div>
+      <h2 class="feature-title-wide">WHY POP!_OS?</h2>
+    </div>
+    <div class="feature-row">
+      <div class="feature-column feature-text">
+        <h3>Workflow</h3>
+        <p>
+          Pop!_OS is designed for fast navigation, easy workspace organization, and fluid, convenient workflow. Your
+          operating system should encourage discovery, not obstruct it.
+        </p>
+        <a class="feature-learn-more" href="#">LEARN MORE &gt;</a>
+      </div>
+      <div class="feature-column feature-image">
+        <img
+          src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/workflowrr.png?t=1741215480"
+          alt="Workflow screenshot">
+      </div>
+    </div>
+    
+    <div class="feature-col">
+      <div class="feature-col feature-image">
+        <img
+          src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/compatibilityr.png?t=1741215688"
+          alt="Workflow screenshot">
+
+      </div>
+      <div class="feature-column feature-col">
+        <h3>Compatibility</h3>
+        <p>
+          Develop software out of the box with a vast array of libraries and tools at your disposal. Pop!_OS uses APT
+          and Flatpak package management, meaning it’s easy to install, remove, and update all software on the OS.
+        </p>
+        <a class="feature-learn-more" href="#">LEARN MORE &gt;</a>
+      </div>
+      
+      
+
+    </div>
+  </section>
+  <div class="feature-row">
+    <div class="feature-column feature-text">
+      <h3>Keep Your Computer Secure</h3>
+      <p>
+        Built with security at its core. Full-disk encryption comes standard, keeping your data safe from unauthorized
+        access. You’re in control of system updates, installing them on your schedule to minimize disruptions. Privacy
+        features help protect your personal information, while firmware management ensures your hardware stays up to
+        date with the latest security patches.
+      </p>
+      <a class="feature-learn-more" href="#">LEARN MORE &gt;</a>
+    </div>
+    <div class="feature-column feature-image">
+      <img
+        src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/security.png?t=1741216101"
+        alt="Drive Encryption screenshot">
+    </div>
+  </div>
+
+  <div class="feature-row">
+    <div class="feature-column feature-image">
+      <img
+        src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/hyper-customization.png?t=1741216245"
+        alt="Dock Settings screenshot">
+    </div>
+    <div class="feature-column feature-text">
+      <h3>Customization</h3>
+      <p>
+        Get comfy with an extensive, easy-to-find list of preferences. Set dock orientation, window tiling, Super
+        navigation, keyboard layout and shortcuts, privacy controls, and more. Your computer, your tool, your way.
+        YOURS.
+      </p>
+    </div>
+  </div>
+  <section class="other-features-section">
+    <h2 class="other-features-title">OTHER FEATURES</h2>
+    <div class="other-features-grid">
+      <div class="other-feature-card">
+        <img
+          src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/hybrid-graphics-pop.jpg?t=1740592366"
+          alt="Hybrid Graphics">
+        <h3>Hybrid Graphics</h3>
+        <p>Set phasers to stunning performance. Toggle between battery-saving and high-powered graphics, or launch
+          individual apps on GPU power.</p>
+      </div>
+      <div class="other-feature-card">
+        <img
+          src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/gaming-pop.jpg?t=1740592418"
+          alt="Gaming">
+        <h3>Gaming</h3>
+        <p>Steam, Lutris, and GameHub create an incredible gaming experience in selection and performance. Let your game
+          library roam free on one OS.</p>
+      </div>
+      <div class="other-feature-card">
+        <img
+          src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/dnd-pop.jpg?t=1740593051"
+          alt="Do Not Disturb">
+        <h3>Do Not Disturb</h3>
+        <p>Get rid of any and all notifications for however long you like. Cast out ye heathens, for there is many a
+          work to be done!</p>
+      </div>
+    </div>
+    <section class="hardware-section">
+  <div class="hardware-subtitle">THE COMPLETE EXPERIENCE</div>
+  <h2 class="hardware-title">HARDWARE MADE FOR POP!_OS</h2>
+  <div class="hardware-grid">
+    <div class="hardware-card">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/detail-laptop.jpg?t=1741300679" alt="Laptops">
+      <h3>Laptops</h3>
+      <p>High-performance laptops designed to harmonize with their software while tightening security.</p>
+      <button class="hardware-btn">SHOP NOW</button>
+    </div>
+    <div class="hardware-card">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/detail-desktop.jpg?t=1741300712" alt="Desktops">
+      <h3>Desktops</h3>
+      <p>Powerful, quiet handcrafted desktops designed for tinkering and engineered for max performance.</p>
+      <button class="hardware-btn">SHOP NOW</button>
+    </div>
+    <div class="hardware-card">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/detail-workstation.jpg?t=1741300626" alt="Workstations">
+      <h3>Workstations</h3>
+      <p>Computers designed for intense tasks, offering robust performance and open-source adaptability.</p>
+      <button class="hardware-btn">SHOP NOW</button>
+    </div>
+    <div class="hardware-card">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/detail-keyboard.jpg?t=1741300741" alt="Keyboards">
+      <h3>Keyboards</h3>
+      <p>Handcrafted mechanical keyboards designed by keyboard enthusiasts for typing at warp speed.</p>
+      <button class="hardware-btn">SHOP NOW</button>
+    </div>
+  </div>
+</section>
+
+  </section>
+<section class="testimonials-section">
+  <h2 class="testimonials-title">TESTIMONIALS</h2>
+  <div class="testimonials-bg">
+    <div class="testimonial-card">
+      <div class="testimonial-author" id="testimonial-author">Amanda T.</div>
+      <div class="testimonial-text" id="testimonial-text">
+        "I am a high school science teacher, and while I do consider myself tech-savvy, I am not one to explore or
+        experiment with different operating systems. I have been using Pop!_OS for several months now and I love it.
+        It is very intuitive and user-friendly for the non-Linux user. Every tool I have needed has been available in
+        the Pop Shop and those tools are easy to download, install, and use. Thank you for creating a Linux OS that is
+        simple and approachable."
+      </div>
+    </div>
+    <button class="testimonial-arrow prev" id="prev">&#8592;</button>
+    <button class="testimonial-arrow next" id="next">&#8594;</button>
+    <div class="testimonial-dots" id="testimonial-dots">
+     
+    </div>
+  </div>
+</section>
+<section class="about-section">
+  <div class="about-label">Proud Advocates for Open Source</div>
+  <h2 class="about-title">ABOUT SYSTEM76</h2>
+  <div class="about-content">
+    <div class="about-text">
+      <h3>Built for User Freedom</h3>
+      <p>Pop!_OS is engineered and designed in-house by System76, the US computer manufacturer. From our factory in Colorado, we craft open source software, repairable computers, and airtight firmware—with the aim of empowering users' ambitions on the best-quality product we can muster.</p>
+      <a class="about-link" href="#">OUR MISSION &gt;</a>
+    </div>
+    <div class="about-image">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/manufacturing-sectioncontent-thelio-building.png?t=1722004652" alt="System76 team building hardware">
+    </div>
+  </div>
+</section>
+<section class="final-cta-section">
+  <h2>UNLEASH YOUR POTENTIAL</h2>
+  <p>Pop!_OS is free to download, and freeing to use. Get started with this powerful OS and take to the stars.</p>
+  <button class="btn-download-final">DOWNLOAD</button>
+  <div class="final-links">
+    <div class="final-link">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/poplinks-docsrr.jpg?t=1741301778" alt="Pop Docs">
+      <div>Pop Docs</div>
+    </div>
+    <div class="final-link">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/poplinks-matter.jpg?t=1741301894" alt="Pop! Chat">
+      <div>Pop! Chat</div>
+    </div>
+    <div class="final-link">
+      <img src="https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/original/image-manager/poplinks-github.jpg?t=1741301914" alt="Github">
+      <div>Github</div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-columns">
+    <div>
+      <a href="#">Contact</a><br>
+      <a href="#">Shipping</a><br>
+      <a href="#">Careers</a><br>
+      <a href="#">About Us</a>
+    </div>
+    <div>
+      <a href="#">Sustainability</a><br>
+      <a href="#">Privacy & Legal</a><br>
+      <a href="#">Blog</a><br>
+      <a href="#">Donate</a>
+    </div>
+    <div class="footer-subscribe">
+      <span>Subscribe for updates on products, OS features, and promotions.</span>
+      <button>SUBSCRIBE</button>
+      <div class="social-icons">
+    <a href="#" title="RSS"><i class="fas fa-rss"></i></a>
+    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+    <a href="#" title="X"><i class="fab fa-x-twitter"></i></a>
+  </div>
+    </div>
+  </div>
+  
+  <div class="footer-copyright">
+    Copyright © 2025 System76, Inc.<br>
+    <a href="#">Manage Website Data Collection Preferences</a>
+  </div>
+</footer>
+
+
+
+
+
+</body>
+
+</html>
